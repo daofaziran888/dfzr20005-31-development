@@ -12,6 +12,9 @@ from app.services.filter_station import FilterStationService
 from app.services.concentrate import ConcentrateService
 from app.services.blending_honey import BlendingHoneyService
 from app.services.filling_line import FillingLineService
+from app.services.line_inspection import LineInspectionService
+from app.services.pack_order import PackOrderService
+from app.services.changeover_voucher import ChangeoverVoucherService
 from app.services.label_design import LabelDesignService
 from app.services.quality_lab import QualityLabService
 from app.services.warehouse_honey import WarehouseHoneyService
@@ -32,6 +35,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "concentrate": ConcentrateService(),
     "blending_honey": BlendingHoneyService(),
     "filling_line": FillingLineService(),
+    "line_inspection": LineInspectionService(),
+    "pack_order": PackOrderService(),
+    "changeover_voucher": ChangeoverVoucherService(),
     "label_design": LabelDesignService(),
     "quality_lab": QualityLabService(),
     "warehouse_honey": WarehouseHoneyService(),

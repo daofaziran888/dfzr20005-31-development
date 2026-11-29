@@ -30,6 +30,24 @@ export type PageResult = {
 export type ActionResult = {
   ok: boolean
   message: string
+  entry?: EntryRow
+}
+
+export type ChangeoverCandidate = {
+  产线: string
+  适用瓶型: string
+  封口规格: string
+  班次: string
+  点检编号: string
+  点检时间: string
+  点检状态: string
+  可办理: boolean
+  已占用窗口: string[]
+}
+
+export type ChangeoverCandidates = {
+  items: ChangeoverCandidate[]
+  total: number
 }
 
 export type OverviewResult = {
